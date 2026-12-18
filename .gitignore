@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+dataset/student_faces/
+trainer/*.yml
+trainer/*.json
+*.db
+.env
